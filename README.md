@@ -1,15 +1,40 @@
-NAO SUBIR NA BRANCH PRINCIPAL, CRIE OUTRA
+# 🏦 Lastro — Gestão de Investimentos
 
-QUALQUER DUVIDA é só abrir o Front End (lastro-ui) e ir na parte de COMO CONFIGURAR, está tudo escrito la
+O **Lastro** é um sistema completo de gestão de carteira de investimentos e inteligência financeira. O sistema é composto por uma API RESTful em **.NET 10 (C#)** com persistência em banco relacional **SQLite** via **Entity Framework Core**, e uma interface reativa moderna construída em **React (TypeScript)** sobre o **Vite**.
 
-## Acesso acadêmico de demonstração
+---
 
-Para executar localmente, use a API em `Development` e consulte
-[lastro-ui/README.md](./lastro-ui/README.md) para os comandos e as credenciais de
-demonstração. Essa conta e os dados semeados não devem ser usados em produção.
+## 🛠️ Tecnologias Utilizadas
 
-- **E-mail:** `demo@lastro.local`
-- **Senha:** `LastroA3!2026`
+### **Backend (API RESTful)**
+- **Linguagem & Framework:** C# / .NET 10.0 (ASP.NET Core Web API)
+- **Arquitetura de API:** Controller-based API com validação e DTOs bilíngues (Português / Inglês)
+- **ORM:** Entity Framework Core (EF Core 10)
+- **Banco de Dados:** SQLite (persistência relacional local no arquivo `lastro.db`)
+- **Serialização JSON:** `System.Text.Json` com suporte a `JsonStringEnumConverter`
 
-O Seed só cria essa conta em desenvolvimento; o backend rejeita o usuário de
-demonstração quando executado em `Production`.
+### **Frontend (Interface Web)**
+- **Framework & Bundler:** React com TypeScript + Vite
+- **Gerenciamento de Estado:** React Hooks nativos (`useState`, `useEffect`)
+- **Cliente HTTP:** Axios (`services/api.ts`)
+- **Visualização de Dados:** Recharts (Gráfico de Pizza para distribuição da carteira e Gráfico de Barras)
+- **Feedback Visual & Ícones:** React Hot Toast & Lucide React Icons
+- **Design System:** CSS Variables (Tema Dark) e Modais Responsivos
+
+---
+
+## 📋 Pré-requisitos
+
+Antes de começar, você precisará ter instalado em sua máquina:
+- [.NET 10.0 SDK](https://dotnet.microsoft.com/download)
+- [Node.js](https://nodejs.org/) (versão 18.x ou superior)
+- [Git](https://git-scm.com/)
+
+---
+
+## 🚀 Como Baixar, Instalar e Executar
+
+### **1. Clonar o Repositório**
+```bash
+git clone [https://github.com/seu-usuario/lastro.git](https://github.com/seu-usuario/lastro.git)
+cd Lastro
